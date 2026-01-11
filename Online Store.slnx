@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MiniKitobDoKon.ConsoleApp/MiniKitobDoKon.ConsoleApp.csproj" />
+  <Project Path="MiniKitobDoKon.Models/MiniKitobDoKon.Models.csproj" />
+  <Project Path="MiniKitobDoKon.Services/MiniKitobDoKon.Services.csproj" />
+</Solution>
